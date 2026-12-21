@@ -1,4 +1,4 @@
-# ITSM Incident Analysis (real public dataset)
+# ITSM Incident Analysis
 
 An Excel analysis of 24,918 real, anonymized IT service-desk incidents, covering SLA performance, reassignments, waiting states and vendor follow-up.
 
